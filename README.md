@@ -274,27 +274,142 @@ A 7-day free trial with no card. One licence covers any number of servers on 2 c
 
 ## Free tools, no sign-up
 
-They run in your browser.
+25 tools for SSH, server config and everyday developer work. They run in your browser.
 
-**Keys and security:** [SSH key generator](https://uppercommand.com/tools/ssh-key-generator/) · [Password generator](https://uppercommand.com/tools/password-generator/) · [SSL certificate decoder](https://uppercommand.com/tools/ssl-certificate-decoder/) · [JWT decoder](https://uppercommand.com/tools/jwt-decoder/)
-
-**Server config:** [Nginx config generator](https://uppercommand.com/tools/nginx-config-generator/) · [systemd service generator](https://uppercommand.com/tools/systemd-service-generator/) · [SSH config generator](https://uppercommand.com/tools/ssh-config-generator/) · [Cron expression generator](https://uppercommand.com/tools/cron-expression-generator/) · [Chmod calculator](https://uppercommand.com/tools/chmod-calculator/)
+| Tool | What it does |
+|---|---|
+| [Password generator](https://uppercommand.com/tools/password-generator/) | Free strong password generator that runs in your browser. Pick 12 to 64 characters, choose symbols and numbers, and check the strength in bits. |
+| [SSH key generator](https://uppercommand.com/tools/ssh-key-generator/) | Free SSH key generator online. Create an Ed25519 or RSA 4096 key pair in your browser, copy the public key and download the private key file. |
+| [Secret and UUID generator](https://uppercommand.com/tools/secret-uuid-generator/) | Generate a random secret key of 128, 256 or 512 bits in hex, Base64 or URL-safe form, plus a UUID v4. Made in your browser, free to use. |
+| [SSL certificate decoder](https://uppercommand.com/tools/ssl-certificate-decoder/) | Free SSL certificate decoder. Paste a PEM certificate to see its domains, issuer, expiry date, key type, serial number and SHA-256 fingerprint. |
+| [JWT decoder](https://uppercommand.com/tools/jwt-decoder/) | Free JWT decoder that runs in your browser. Read the header, payload and expiry of a JSON Web Token, verify HS256 signatures or make test tokens. |
+| [HMAC generator](https://uppercommand.com/tools/hmac-generator/) | Free HMAC generator for SHA-256, SHA-512, SHA-384 and SHA-1. Enter a secret and message to get the signature in hex and Base64, in your browser. |
+| [Hash generator](https://uppercommand.com/tools/hash-generator/) | Free SHA-256 hash generator for text and files up to 500 MB, with SHA-512, SHA-1 and MD5. Paste an expected checksum to compare. No upload. |
+| [Cron expression generator](https://uppercommand.com/tools/cron-expression-generator/) | Free cron expression generator. Pick a preset or type a crontab schedule, check it for errors and see the next five run times in your browser. |
+| [Chmod calculator](https://uppercommand.com/tools/chmod-calculator/) | Free chmod calculator for Linux file permissions. Switch read, write and execute for owner, group and others to get the octal number and command. |
+| [Nginx config generator](https://uppercommand.com/tools/nginx-config-generator/) | Free Nginx config generator. Build a server block for a reverse proxy, static site or PHP site, with security headers and the commands to enable it. |
+| [Apache virtual host generator](https://uppercommand.com/tools/apache-virtual-host-generator/) | Free Apache virtual host generator for a reverse proxy, static site or PHP-FPM site. Get the .conf file plus the a2enmod and a2ensite commands. |
+| [systemd service generator](https://uppercommand.com/tools/systemd-service-generator/) | Free systemd service file generator. Turn a command into a .service unit that starts at boot, restarts on failure and runs as a non-root user. |
+| [SSH config generator](https://uppercommand.com/tools/ssh-config-generator/) | Free SSH config generator. Create a Host entry for ~/.ssh/config with user, port, identity file and ProxyJump, so you can connect with a short name. |
+| [.env file checker](https://uppercommand.com/tools/env-file-checker/) | Free .env file checker. Find duplicate keys, missing equals signs, unclosed quotes and spaces, and get a .env.example with all values removed. |
+| [.gitignore generator](https://uppercommand.com/tools/gitignore-generator/) | Free .gitignore generator. Switch on Node, Python, PHP, Java, Go, Rust, Ruby, macOS, Windows, editor and secret rules, then copy one clean file. |
+| [JSON formatter](https://uppercommand.com/tools/json-formatter/) | Free JSON formatter and validator. Indent or minify JSON, see where a syntax error is, and copy the result. It runs in your browser with no upload. |
+| [XML formatter](https://uppercommand.com/tools/xml-formatter/) | Free XML formatter that indents messy XML and checks that it is well formed. Paste a config, feed or sitemap. It runs in your browser with no upload. |
+| [CSV to JSON](https://uppercommand.com/tools/csv-to-json/) | Convert CSV to JSON or JSON to CSV in your browser. Handles quoted fields, commas and line breaks inside values. Free, and your data is not uploaded. |
+| [Base64, URL and HTML encoder](https://uppercommand.com/tools/base64-encode-decode/) | Base64 encode and decode UTF-8 text in your browser, including URL-safe input. Also does URL percent-encoding and HTML entities. Nothing is uploaded. |
+| [Diff checker](https://uppercommand.com/tools/diff-checker/) | Free diff checker to compare two texts line by line. Removed and added lines are marked. Good for config files. Runs in your browser, no upload. |
+| [Regex tester](https://uppercommand.com/tools/regex-tester/) | Free regex tester: try a JavaScript regular expression on your text and see each match, its position and capture groups. Runs in your browser. |
+| [Unix timestamp converter](https://uppercommand.com/tools/unix-timestamp-converter/) | Unix timestamp converter for seconds or milliseconds. See UTC, local time and ISO 8601, or turn a date into epoch time. Runs in your browser. |
+| [Subnet calculator](https://uppercommand.com/tools/subnet-calculator/) | Free IPv4 subnet calculator. Enter an address in CIDR form to get the network, netmask, wildcard, host range, broadcast and usable addresses. |
+| [URL parser](https://uppercommand.com/tools/url-parser/) | Free URL parser that splits an address into scheme, user, password, host, port, path, fragment and query parameters. Runs locally in your browser. |
+| [HTTP status codes, ports and MIME types](https://uppercommand.com/tools/http-status-codes/) | Searchable list of HTTP status codes, including Nginx and Cloudflare errors, plus common server port numbers and file MIME types. Free and quick. |
 
 All tools: [uppercommand.com/tools](https://uppercommand.com/tools/)
 
 ---
 
-## Guides and comparisons
+## Server guides
 
-| Guides | Comparisons |
+| Guide | What it does |
 |---|---|
-| [SSH from Windows 11](https://uppercommand.com/guides/ssh-from-windows-11/) | [vs PuTTY](https://uppercommand.com/compare/uppercommand-vs-putty/) |
-| [Manage a VPS without a control panel](https://uppercommand.com/guides/manage-vps-without-control-panel/) | [vs MobaXterm](https://uppercommand.com/compare/uppercommand-vs-mobaxterm/) |
-| [Install n8n on Ubuntu](https://uppercommand.com/guides/install-n8n-on-ubuntu-vps/) | [vs Termius](https://uppercommand.com/compare/uppercommand-vs-termius/) |
-| [Self-host Vaultwarden](https://uppercommand.com/guides/self-host-vaultwarden-on-vps/) | [vs RunCloud](https://uppercommand.com/compare/uppercommand-vs-runcloud/) |
-| [Uptime Kuma without Docker](https://uppercommand.com/guides/install-uptime-kuma-on-ubuntu-without-docker/) | [vs Laravel Forge](https://uppercommand.com/compare/uppercommand-vs-laravel-forge/) |
+| [How to install n8n on an Ubuntu VPS with HTTPS](https://uppercommand.com/guides/install-n8n-on-ubuntu-vps/) | Install n8n 3 on an Ubuntu 24.04 VPS with Docker Compose, Nginx and a free Let’s Encrypt certificate, with firewall, backups, updates and fixes. |
+| [How to self-host Vaultwarden on a VPS, securely](https://uppercommand.com/guides/self-host-vaultwarden-on-vps/) | Run Vaultwarden on an Ubuntu 24.04 VPS with Docker, Nginx and HTTPS: closed sign-ups, a hashed admin token, backups you can restore and updates. |
+| [How to install Uptime Kuma on Ubuntu without Docker](https://uppercommand.com/guides/install-uptime-kuma-on-ubuntu-without-docker/) | Install Uptime Kuma on Ubuntu 24.04 without Docker: Node.js with a checked download, a systemd service, Nginx with HTTPS, backups and updates. |
+| [How to install PocketBase on a VPS with SSL](https://uppercommand.com/guides/install-pocketbase-on-vps-with-ssl/) | Deploy PocketBase on an Ubuntu 24.04 VPS: verified download, its own user, systemd, Nginx with a Let’s Encrypt certificate, backups and upgrades. |
+| [How to manage a VPS without a control panel](https://uppercommand.com/guides/manage-vps-without-control-panel/) | Manage an Ubuntu server without cPanel or a web panel: SSH, updates, firewall, services, HTTPS and backups, or a desktop app with a GUI over SSH. |
+| [How to SSH from Windows 11 to a Linux server](https://uppercommand.com/guides/ssh-from-windows-11/) | Use the SSH client built into Windows 11: connect from PowerShell, make a key, copy it to your server, save hosts in a config file, move files and fix errors. |
 
-[SSH client for Windows](https://uppercommand.com/ssh-client-for-windows/)
+---
+
+## Comparisons
+
+| Comparison | What it does |
+|---|---|
+| [UpperCommand vs Termius](https://uppercommand.com/compare/uppercommand-vs-termius/) | UpperCommand vs Termius: features, prices and where each one is stronger. Termius is a cross-platform SSH client; UpperCommand also runs sites, databases and backups. |
+| [UpperCommand vs RunCloud](https://uppercommand.com/compare/uppercommand-vs-runcloud/) | Compare UpperCommand and RunCloud: price for your number of servers, where access is held, deploys, backups and monitoring, with the cases where RunCloud is the better choice. |
+| [UpperCommand vs Ploi](https://uppercommand.com/compare/uppercommand-vs-ploi/) | UpperCommand vs Ploi compared on price, server limits, backups, monitoring and file access, plus where Ploi wins: Git deploys, free plan and team tools. |
+| [UpperCommand vs Laravel Forge](https://uppercommand.com/compare/uppercommand-vs-laravel-forge/) | Laravel Forge or UpperCommand? Compare prices, server limits, backups, monitoring and deploys, and see when Forge is the right tool and when a desktop app is. |
+| [UpperCommand vs ServerPilot](https://uppercommand.com/compare/uppercommand-vs-serverpilot/) | ServerPilot charges per server and per app; UpperCommand is one flat price a year. Compare WordPress installs, SSL, backups, monitoring and who each one suits. |
+| [UpperCommand vs PuTTY](https://uppercommand.com/compare/uppercommand-vs-putty/) | PuTTY or UpperCommand on Windows 11? What each does: terminal, SFTP, keys, port forwarding, websites, databases and backups, plus how to move your .ppk keys. |
+| [UpperCommand vs MobaXterm](https://uppercommand.com/compare/uppercommand-vs-mobaxterm/) | MobaXterm vs UpperCommand: SSH, SFTP, X11, RDP, port forwarding, server backups and price. When MobaXterm is the better choice and when a server manager is. |
+
+Also: [SSH client for Windows](https://uppercommand.com/ssh-client-for-windows/)
+
+---
+
+## Documentation
+
+<details>
+<summary><b>Getting started</b> (4)</summary><br />
+
+- [Getting started with UpperCommand](https://uppercommand.com/docs/getting-started/)
+- [Install UpperCommand](https://uppercommand.com/docs/install/)
+- [Add a server and connect over SSH](https://uppercommand.com/docs/servers/)
+- [Import servers from your SSH config](https://uppercommand.com/docs/import-ssh-config/)
+
+</details>
+
+<details>
+<summary><b>Everyday work</b> (9)</summary><br />
+
+- [Watch a server on the dashboard](https://uppercommand.com/docs/dashboard/)
+- [Use the SSH terminal](https://uppercommand.com/docs/terminal/)
+- [Set up and use the AI assistant](https://uppercommand.com/docs/ai-assistant/)
+- [Manage files on your server over SFTP](https://uppercommand.com/docs/files/)
+- [Read and follow server logs](https://uppercommand.com/docs/logs/)
+- [Find what fills the disk](https://uppercommand.com/docs/disk-space/)
+- [Use the built-in tools](https://uppercommand.com/docs/tools/)
+- [Find what changed on a server](https://uppercommand.com/docs/what-changed/)
+- [Use command search](https://uppercommand.com/docs/command-search/)
+
+</details>
+
+<details>
+<summary><b>Websites and data</b> (11)</summary><br />
+
+- [Install Nginx, MySQL and other server software](https://uppercommand.com/docs/stack-setup/)
+- [Deploy WordPress, Next.js and other web apps to your server](https://uppercommand.com/docs/web-apps/)
+- [Add a domain with free SSL: Let’s Encrypt or Cloudflare](https://uppercommand.com/docs/ssl-and-domains/)
+- [Manage WordPress and your other websites](https://uppercommand.com/docs/website-manager/)
+- [Create MySQL and PostgreSQL databases and users](https://uppercommand.com/docs/databases/)
+- [Install n8n, LiteLLM, AnythingLLM, OpenClaw and Ollama](https://uppercommand.com/docs/ai-apps/)
+- [Install phpMyAdmin, PocketBase, Uptime Kuma, Vaultwarden and Nextcloud](https://uppercommand.com/docs/self-hosted-apps/)
+- [Manage Cloudflare DNS records](https://uppercommand.com/docs/dns/)
+- [Make a staging copy and push it to live](https://uppercommand.com/docs/staging/)
+- [Move a website to another server](https://uppercommand.com/docs/move-website/)
+- [Manage PHP versions and settings for each website](https://uppercommand.com/docs/php/)
+
+</details>
+
+<details>
+<summary><b>Keep it running</b> (4)</summary><br />
+
+- [Back up a Linux server to S3, Google Drive and more](https://uppercommand.com/docs/backups/)
+- [Schedule cron jobs with retries, history and alerts](https://uppercommand.com/docs/cron-jobs/)
+- [Set up server alerts by email, Slack or Telegram](https://uppercommand.com/docs/notifications/)
+- [Save and run bash scripts on your server](https://uppercommand.com/docs/scripts/)
+
+</details>
+
+<details>
+<summary><b>Stay in control</b> (4)</summary><br />
+
+- [Run a Linux server security audit](https://uppercommand.com/docs/security-audit/)
+- [Create, authorize and revoke SSH keys](https://uppercommand.com/docs/ssh-keys/)
+- [Set up SSH port forwarding and tunnels](https://uppercommand.com/docs/port-forwarding/)
+- [Move UpperCommand and your SSH servers to a new computer](https://uppercommand.com/docs/move-mac/)
+
+</details>
+
+<details>
+<summary><b>Account and help</b> (4)</summary><br />
+
+- [Free trial and license](https://uppercommand.com/docs/license-and-trial/)
+- [Keyboard shortcuts](https://uppercommand.com/docs/keyboard-shortcuts/)
+- [Security and privacy](https://uppercommand.com/docs/security-and-privacy/)
+- [Troubleshooting connections and the app](https://uppercommand.com/docs/troubleshooting/)
+
+</details>
 
 ---
 

@@ -11,6 +11,8 @@
 <a href="https://uppercommand.com/pricing/"><img src="https://img.shields.io/badge/Free%20trial-7%20days%2C%20no%20card-2ea44f?style=flat-square" alt="Free trial: 7 days, no card" /></a>
 <a href="https://uppercommand.com/docs/"><img src="https://img.shields.io/badge/Docs-Read-0969da?style=flat-square" alt="Docs: Read" /></a>
 <a href="https://uppercommand.com/guides/"><img src="https://img.shields.io/badge/Guides-VPS%20%26%20SSH-6f42c1?style=flat-square" alt="Guides: VPS & SSH" /></a>
+<a href="https://x.com/upper_command"><img src="https://img.shields.io/badge/X-@upper__command-000000?style=flat-square&logo=x&logoColor=white" alt="UpperCommand on X" /></a>
+<a href="https://www.instagram.com/upper.command/"><img src="https://img.shields.io/badge/Instagram-@upper.command-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="UpperCommand on Instagram" /></a>
 
 **[Download](https://uppercommand.com/download/)** · **[Features](https://uppercommand.com/features/)** · **[Pricing](https://uppercommand.com/pricing/)** · **[Security](https://uppercommand.com/security/)** · **[Docs](https://uppercommand.com/docs/)** · **[Changelog](https://uppercommand.com/changelog/)**
 
@@ -340,8 +342,9 @@ No. The app runs on Mac and Windows. The servers you manage run Linux.
 
 **Kashyap Kumbhani** · [X](https://x.com/kashyap182000) · [LinkedIn](https://www.linkedin.com/in/kashyap-kumbhani/)
 
-## Support
+## Follow and support
 
+[X: @upper_command](https://x.com/upper_command) · [Instagram: @upper.command](https://www.instagram.com/upper.command/) · 
 [Contact us](https://uppercommand.com/contact/) · [Documentation](https://uppercommand.com/docs/)
 
 <sub>Product names and logos belong to their owners. Pictures show the real app with sample servers.</sub>
